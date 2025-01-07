@@ -2,6 +2,18 @@
 NOTE. THIS WIKI IS CURRENTLY UNDER DEVELOPMENT!
 
 Welcome to the Marbled's Arsenal wiki! Here, you'll find all the information about this mod.
+## Dependencies
+Marbled's Arsenal requires the 2 following mods, which are available on both CurseForge and Modrinth;
+### Geckolib
+-
+-
+### Marbled's Core
+-
+-
+
+## Armors
+
+## Crafting
 
 ## License/Usage Guidelines
 Marbled's Arsenal is under the All Rights Reserved license.
