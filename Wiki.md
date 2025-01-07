@@ -16,8 +16,10 @@ Marbled's Arsenal requires the 2 following mods, which are available on both Cur
 ## Crafting
 
 ## License/Usage Guidelines
-Marbled's Arsenal is under the All Rights Reserved license.
-Important usage guidelines are;
+### All Rights Reserved
+Marbled's Arsenal is under the "All Rights Reserved" license.
+### Usage Guidelines
+Additional usage guidelines for Marbled's Arsenal are;
 - may use this in your modpacks, no credit required but it would be appreciated.
 - You may use this in your video, no credit required but it would be appreciated.
 - You may NOT re-distribute this mod or its assets ANYWHERE.
