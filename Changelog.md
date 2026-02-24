@@ -5,6 +5,12 @@
 - Updated Forge to 36.2.34 (1.16.5)
 - Updated Geckolib to 4.8.3 (1.20.1)
 - Backported current features 1.20.1 to 1.19.2, 1.18.2, and 1.16.5.
+   - New Ghillies of all leaf variants
+   - Changed assets
+   - Changed armor stats
+   - Changed recipes
+   - Minor tab reordering
+- Now requires Misc Metals 1.0.3.1 (MCORE) (1.19.2)
 - Updated icon + description
 - Backend cleanup, optimizations, and organizations
 - Changed spelling with UN acronyms. U.N. -> UN (1.20.1)
