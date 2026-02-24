@@ -1,2 +1,13 @@
 ## 2.4.0.0
-- INDEVELOPMENT
+- Updated Forge to 47.4.10 (1.20.1)
+- Updated Forge to 43.5.0 (1.19.2)
+- Updated Forge to 40.3.0 (1.18.2)
+- Updated Forge to 36.2.34 (1.16.5)
+- Updated Geckolib to 4.8.3 (1.20.1)
+- Backported current features 1.20.1 to 1.19.2, 1.18.2, and 1.16.5.
+- Updated icon + description
+- Backend cleanup, optimizations, and organizations
+- Changed spelling with UN acronyms. U.N. -> UN (1.20.1)
+- Fixed spelling error with the SWAT acronym. Swat -> SWAT (1.20.1)
+- Fixed recipe inconsistencies with UN items. UN Military Beret used Light Blue Dye instead of Blue Dye like what all other UN items use (1.20.1)
+- Removed Medical variants of combat helmets/helmet gas masks (1.19.2-)
