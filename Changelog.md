@@ -13,7 +13,7 @@
 - Now requires Misc Metals 1.0.3.1 (MCORE) (1.19.2)
 - Updated icon + description
 - Backend cleanup, optimizations, and organizations
-- Changed spelling with UN acronyms. U.N. -> UN (1.20.1)
-- Fixed spelling error with the SWAT acronym. Swat -> SWAT (1.20.1)
-- Fixed recipe inconsistencies with UN items. UN Military Beret used Light Blue Dye instead of Blue Dye like what all other UN items use (1.20.1)
+- Changed spelling with UN acronyms. U.N. -> UN
+- Fixed spelling error with the SWAT acronym. Swat -> SWAT
+- Fixed recipe inconsistencies with UN items. UN Military Beret used Light Blue Dye instead of Blue Dye like what all other UN items use
 - Removed Medical variants of combat helmets/helmet gas masks (1.19.2-)
