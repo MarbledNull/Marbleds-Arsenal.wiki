@@ -1,4 +1,4 @@
-## 2.4.0.0
+## 2.4.0.0 "Legacy Update"
 - Updated Forge to 47.4.10 (1.20.1)
 - Updated Forge to 43.5.0 (1.19.2)
 - Updated Forge to 40.3.0 (1.18.2)
