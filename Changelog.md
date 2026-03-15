@@ -14,6 +14,7 @@
 - Updated icon + description
 - Backend cleanup, optimizations, and organizations
 - Changed spelling with UN acronyms. U.N. -> UN
+- Changed Stop Sign recipe to use Iron Ingots instead of Steel Sheets
 - Fixed spelling error with the SWAT acronym. Swat -> SWAT
 - Fixed recipe inconsistencies with UN items. UN Military Beret used Light Blue Dye instead of Blue Dye like what all other UN items use
 - Removed Medical variants of combat helmets/helmet gas masks (1.19.2-)
